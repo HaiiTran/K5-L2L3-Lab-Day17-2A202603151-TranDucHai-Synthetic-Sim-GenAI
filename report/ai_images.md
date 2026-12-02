@@ -20,4 +20,4 @@ Tạo một ảnh giả lập tổng hợp, phong cách ảnh dashcam, khung nga
 ```
 - Số ảnh sinh ra: 25            Số ảnh giữ lại: 23
 - Lỗi thường gặp ở ảnh AI: mất nét, mất cạnh, không vẽ rõ biển báo, hình ảnh không được chân thực và tự nhiên
-- So với ảnh CARLA, ảnh AI hơn gì và kém gì: ảnh AI có bối cảnh đa dạng ơn, ảnh tuy chân thực và tự nhiên hơn nhưng nét vật thể như nét người đi bộ sẽ không được rõ nét và chi tiết như ảnh CARLA, có cảm giác bất hợp lý hơn.
+- So với ảnh CARLA, ảnh AI hơn gì và kém gì: ảnh AI có bối cảnh đa dạng hơn, bám sát được vào bối cảnh việt nam hơn ảnh CARLA. Ảnh AI tuy chân thực và tự nhiên hơn nhưng nét vật thể như nét người đi bộ vẫn không được rõ nét và chi tiết, có cảm giác bất hợp lý ở khung chân hay tay của người.
